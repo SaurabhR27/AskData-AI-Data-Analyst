@@ -1,5 +1,7 @@
 # AskData AI — Natural-Language Data Analyst
 
+![Project banner](assets/banner.svg)
+
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![Streamlit](https://img.shields.io/badge/App-Streamlit-FF4B4B) ![SQL](https://img.shields.io/badge/Query-SQL-336791) ![Portfolio](https://img.shields.io/badge/Project-Portfolio-success)
 
 An interactive analytics copilot that turns common business questions into SQL-backed analysis. Built by **Saurabh Rastogi**.
