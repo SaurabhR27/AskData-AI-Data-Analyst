@@ -7,7 +7,12 @@
 An interactive analytics copilot that turns common business questions into SQL-backed analysis. Built by **Saurabh Rastogi**.
 
 ## Live dashboard
-Deploy this repository on [Streamlit Community Cloud](https://share.streamlit.io/) with app.py as the entry point. A public live URL will be added after deployment and verification.
+
+<https://saurabhr27-askdata-ai-data-analyst-app-pwzt2t.streamlit.app/>
+
+[![Open live app](https://img.shields.io/badge/🚀_Open-Live_Dashboard-FF4B4B?style=for-the-badge)](https://saurabhr27-askdata-ai-data-analyst-app-pwzt2t.streamlit.app/) · [View source code](https://github.com/SaurabhR27/AskData-AI-Data-Analyst)
+
+The app is deployed on Streamlit Community Cloud.
 
 ## What it demonstrates
 - Executive KPIs: revenue, profit, order count, and profit margin.
